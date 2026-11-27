@@ -598,3 +598,9 @@ function animateSnow() {
 }
 
 animateSnow();
+
+const musica = document.getElementById("musicaNavidad");
+
+document.addEventListener("click", () => {
+    musica.play();
+}, { once: true });
